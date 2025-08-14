@@ -1,0 +1,632 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "0FcrqHv-jcbl"
+      },
+      "outputs": [],
+      "source": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Theory questions answer:-"
+      ],
+      "metadata": {
+        "id": "0MRUlvo0atNS"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "6rCW3fqh0DyS"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1. What is Python, and why is it popular?\n",
+        "    - Python is a programming language that’s very easy to read and write. It’s popular because it’s simple to learn, works on many types of projects like websites, games, and AI, and has a lot of ready-made tools you can use."
+      ],
+      "metadata": {
+        "id": "x5bTrhnBjge3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2. What is an interpreter in Python?\n",
+        "  -  \n",
+        "The interpreter is like a translator for Python. It reads your code line by line and tells the computer what to do."
+      ],
+      "metadata": {
+        "id": "LI5DkjsAjejk"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "3. What are pre-defined keywords in Python?\n",
+        "  -  \n",
+        "Keywords are special words that Python already understands, like if, for, while, True, False. They have fixed meanings and you can’t use them as names for things you create."
+      ],
+      "metadata": {
+        "id": "rElsZ-VMkSul"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4. Can keywords be used as variable names?\n",
+        "  -   \n",
+        "No, because they are already used by Python for specific purposes."
+      ],
+      "metadata": {
+        "id": "qjn3F6G2lMQg"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "5. What is mutability in Python?\n",
+        "  -\n",
+        "Mutability means whether you can change something after you create it. If something is mutable, you can change it like a list. If it’s immutable, you can’t change it like a tuple or string."
+      ],
+      "metadata": {
+        "id": "YaydpUpklUNL"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "6. Why are lists mutable, but tuples are immutable?\n",
+        "   -  \n",
+        "Lists are made so you can change their items anytime. Tuples are made so their items stay fixed once you create them."
+      ],
+      "metadata": {
+        "id": "rq5X_1wvlpDS"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "7. What is the difference between == and is in Python?\n",
+        "\n",
+        "  -  \n",
+        "== :- checks if two things have the same value.\n",
+        "\n",
+        "    is :- checks if two things are actually the same object in memory."
+      ],
+      "metadata": {
+        "id": "CSBN9tE1l7QT"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "8. What are logical operators in Python?\n",
+        "  -   \n",
+        "and → both things must be true.\n",
+        "\n",
+        "      or → at least one thing must be true.\n",
+        "\n",
+        "       not → makes true things false and false things true."
+      ],
+      "metadata": {
+        "id": "lvx7WUTSmVk5"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "9. What is type casting in Python?\n",
+        "\n",
+        "   -   \n",
+        "Type casting is converting one data type into another, such as converting an integer to a string or a string to a float."
+      ],
+      "metadata": {
+        "id": "KHINyb6TZo0t"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "10. What is the difference between implicit and explicit type casting?\n",
+        "\n",
+        "   -    \n",
+        "Implicit Casting (Type Conversion): Python automatically converts one data type to another when needed. Example: 3 + 2.5 becomes 5.5 automatically.\n",
+        "\n",
+        "      Explicit Casting: You manually convert data types using functions like int(), float(), str()."
+      ],
+      "metadata": {
+        "id": "efyGZmyqZu7h"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "11. What is the purpose of conditional statements in Python?\n",
+        "\n",
+        "   -   \n",
+        "Conditional statements control the flow of a program by executing different code blocks depending on whether a condition is True or False. Examples: if, elif, else."
+      ],
+      "metadata": {
+        "id": "gJ_Rg2pBZ76h"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "12. How does the elif statement work?\n",
+        "\n",
+        "   -   \n",
+        "The elif statement checks another condition if the previous if condition was False. It stands for “else if” and avoids multiple nested if statements."
+      ],
+      "metadata": {
+        "id": "eNuAKErOaNIG"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "13. What is the difference between for and while loops?\n",
+        "\n",
+        "   -  \n",
+        "for loop: Runs for a fixed number of iterations (often used with sequences like lists or range()).\n",
+        "\n",
+        "     while loop: Runs until a condition becomes False (good for unknown iteration counts)."
+      ],
+      "metadata": {
+        "id": "j7IrQK1LaUge"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "14. Describe a scenario where a while loop is more suitable than a for loop.\n",
+        "\n",
+        "   -   \n",
+        "A while loop is better when you don’t know in advance how many times the loop should run — for example, reading user input until they type “exit”."
+      ],
+      "metadata": {
+        "id": "66C7-tXCahXS"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Practical questions answers:-"
+      ],
+      "metadata": {
+        "id": "RZ9qafHC0G4X"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"1 Write a Python program to print \"Hello, World!\"\n",
+        "\"\"\"\n",
+        "\n",
+        "print(\"Hello, World!\")"
+      ],
+      "metadata": {
+        "id": "XPx-eOYt1igS",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "98a72cfd-f01f-4fd0-88af-657a0c07a7e5"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, World!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"2.Write a Python program that displays your name and age. \"\"\"\n",
+        "\n",
+        "name = \"John Doe\"\n",
+        "age = 25\n",
+        "print(f\"My name is {name} and I am {age} years old.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fARK9z_J7d5X",
+        "outputId": "62a04deb-5ac0-43ca-ba51-bf514eb41883"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "My name is John Doe and I am 25 years old.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"3. Write code to print all the pre-defined keywords in Python using the keyword library.\"\"\"\n",
+        "\n",
+        "import keyword\n",
+        "print(keyword.kwlist)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aeg66vDH7t5J",
+        "outputId": "c662917c-d5ee-442d-ca30-c23262532b1e"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\" 4. Write a program that checks if a given word is a Python keyword.\"\"\"\n",
+        "\n",
+        "import keyword\n",
+        "word = input(\"Enter a word: \")\n",
+        "if keyword.iskeyword(word):\n",
+        "    print(f\"{word} is a Python keyword.\")\n",
+        "else:\n",
+        "    print(f\"{word} is not a Python keyword.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 582
+        },
+        "collapsed": true,
+        "id": "aUPq9CH_8ITW",
+        "outputId": "a954dbe8-497c-4787-df93-bd45533bc4b8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "KeyboardInterrupt",
+          "evalue": "Interrupted by user",
+          "traceback": [
+            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+            "\u001b[0;31mKeyboardInterrupt\u001b[0m                         Traceback (most recent call last)",
+            "\u001b[0;32m/tmp/ipython-input-38413145.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      2\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      3\u001b[0m \u001b[0;32mimport\u001b[0m \u001b[0mkeyword\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m----> 4\u001b[0;31m \u001b[0mword\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0minput\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Enter a word: \"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m      5\u001b[0m \u001b[0;32mif\u001b[0m \u001b[0mkeyword\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0miskeyword\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mword\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      6\u001b[0m     \u001b[0mprint\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34mf\"{word} is a Python keyword.\"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;32m/usr/local/lib/python3.11/dist-packages/ipykernel/kernelbase.py\u001b[0m in \u001b[0;36mraw_input\u001b[0;34m(self, prompt)\u001b[0m\n\u001b[1;32m   1175\u001b[0m                 \u001b[0;34m\"raw_input was called, but this frontend does not support input requests.\"\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1176\u001b[0m             )\n\u001b[0;32m-> 1177\u001b[0;31m         return self._input_request(\n\u001b[0m\u001b[1;32m   1178\u001b[0m             \u001b[0mstr\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mprompt\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m,\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1179\u001b[0m             \u001b[0mself\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0m_parent_ident\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;34m\"shell\"\u001b[0m\u001b[0;34m]\u001b[0m\u001b[0;34m,\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;32m/usr/local/lib/python3.11/dist-packages/ipykernel/kernelbase.py\u001b[0m in \u001b[0;36m_input_request\u001b[0;34m(self, prompt, ident, parent, password)\u001b[0m\n\u001b[1;32m   1217\u001b[0m             \u001b[0;32mexcept\u001b[0m \u001b[0mKeyboardInterrupt\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1218\u001b[0m                 \u001b[0;31m# re-raise KeyboardInterrupt, to truncate traceback\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m-> 1219\u001b[0;31m                 \u001b[0;32mraise\u001b[0m \u001b[0mKeyboardInterrupt\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Interrupted by user\"\u001b[0m\u001b[0;34m)\u001b[0m \u001b[0;32mfrom\u001b[0m \u001b[0;32mNone\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m   1220\u001b[0m             \u001b[0;32mexcept\u001b[0m \u001b[0mException\u001b[0m\u001b[0;34m:\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m   1221\u001b[0m                 \u001b[0mself\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mlog\u001b[0m\u001b[0;34m.\u001b[0m\u001b[0mwarning\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Invalid Message:\"\u001b[0m\u001b[0;34m,\u001b[0m \u001b[0mexc_info\u001b[0m\u001b[0;34m=\u001b[0m\u001b[0;32mTrue\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;31mKeyboardInterrupt\u001b[0m: Interrupted by user"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"5. Create a list and tuple in Python, and demonstrate how attempting to change an element works differently for each.\"\"\"\n",
+        "\n",
+        "my_list = [1, 2, 3]\n",
+        "my_tuple = (1, 2, 3)\n",
+        "\n",
+        "# Changing list\n",
+        "my_list[0] = 10\n",
+        "print(\"Modified List:\", my_list)\n",
+        "\n",
+        "# Tuples are immutable\n",
+        "try:\n",
+        "    my_tuple[0] = 10\n",
+        "except TypeError:\n",
+        "    print(\"Tuples are immutable, can't change elements.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zGKDYPCQ8Ubp",
+        "outputId": "86f24e9e-9405-438d-da99-d6844c4b3627"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Modified List: [10, 2, 3]\n",
+            "Tuples are immutable, can't change elements.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"6. Write a function to demonstrate the behavior of mutable and immutable arguments.\"\"\"\n",
+        "\n",
+        "def modify_list(lst):\n",
+        "    lst.append(4)\n",
+        "\n",
+        "def modify_int(x):\n",
+        "    x += 5\n",
+        "    return x\n",
+        "\n",
+        "my_list = [1, 2, 3]\n",
+        "modify_list(my_list)\n",
+        "print(\"List after modification:\", my_list)  # Mutable\n",
+        "\n",
+        "num = 10\n",
+        "print(\"Number after modification:\", modify_int(num))  # Immutable\n",
+        "print(\"Original Number:\", num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5-U1YlCo8x7Y",
+        "outputId": "375b2333-6a96-417c-9f73-ade8cbc48b42"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "List after modification: [1, 2, 3, 4]\n",
+            "Number after modification: 15\n",
+            "Original Number: 10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"7.Write a program that performs basic arithmetic operations on two user-input numbers.\n",
+        "\"\"\"\n",
+        "\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "print(\"Sum:\", a + b)\n",
+        "print(\"Difference:\", a - b)\n",
+        "print(\"Product:\", a * b)\n",
+        "print(\"Division:\", a / b if b != 0 else \"Undefined\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 332
+        },
+        "collapsed": true,
+        "id": "Mi0ucPxp88T-",
+        "outputId": "5a39c947-89e7-49d5-995c-c6a9b29b92a8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Enter first number: \n"
+          ]
+        },
+        {
+          "output_type": "error",
+          "ename": "ValueError",
+          "evalue": "invalid literal for int() with base 10: ''",
+          "traceback": [
+            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+            "\u001b[0;31mValueError\u001b[0m                                Traceback (most recent call last)",
+            "\u001b[0;32m/tmp/ipython-input-835760375.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      2\u001b[0m \"\"\"\n\u001b[1;32m      3\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m----> 4\u001b[0;31m \u001b[0ma\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0mint\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0minput\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Enter first number: \"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m      5\u001b[0m \u001b[0mb\u001b[0m \u001b[0;34m=\u001b[0m \u001b[0mint\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0minput\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0;34m\"Enter second number: \"\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      6\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;31mValueError\u001b[0m: invalid literal for int() with base 10: ''"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"8.Write a program to demonstrate the use of logical operators.\n",
+        "\"\"\"\n",
+        "\n",
+        "x = True\n",
+        "y = False\n",
+        "\n",
+        "print(\"x and y:\", x and y)\n",
+        "print(\"x or y:\", x or y)\n",
+        "print(\"not x:\", not x)"
+      ],
+      "metadata": {
+        "id": "G_KCEGcW9Hl9"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"9. Write a Python program to convert user input from string to integer, float, and boolean types.\n",
+        "\"\"\"\n",
+        "\n",
+        "data = input(\"Enter something: \")\n",
+        "\n",
+        "# Convert to int\n",
+        "try:\n",
+        "    int_data = int(data)\n",
+        "    print(\"Integer:\", int_data)\n",
+        "except ValueError:\n",
+        "    print(\"Cannot convert to integer.\")\n",
+        "\n",
+        "# Convert to float\n",
+        "try:\n",
+        "    float_data = float(data)\n",
+        "    print(\"Float:\", float_data)\n",
+        "except ValueError:\n",
+        "    print(\"Cannot convert to float.\")\n",
+        "\n",
+        "# Convert to boolean\n",
+        "bool_data = bool(data)\n",
+        "print(\"Boolean:\", bool_data)"
+      ],
+      "metadata": {
+        "id": "BzGOuQWU9UB4"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\" 10. Write code to demonstrate type casting with list elements.\n",
+        "\n",
+        "\"\"\"\n",
+        "\n",
+        "my_list = [\"1\", \"2\", \"3\"]\n",
+        "int_list = list(map(int, my_list))\n",
+        "print(\"Integer List:\", int_list)"
+      ],
+      "metadata": {
+        "id": "xyka27-M9eXa"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"11.Write a program that checks if a number is positive, negative, or zero.\n",
+        "\"\"\"\n",
+        "\n",
+        "num = float(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num > 0:\n",
+        "    print(\"Positive\")\n",
+        "elif num < 0:\n",
+        "    print(\"Negative\")\n",
+        "else:\n",
+        "    print(\"Zero\")"
+      ],
+      "metadata": {
+        "id": "9_3E0KaB9qcg"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\"\"\"12.Write a for loop to print numbers from 1 to 10.\n",
+        "\"\"\"\n",
+        "\n",
+        "for i in range(1, 11):\n",
+        "    print(i)"
+      ],
+      "metadata": {
+        "id": "BSh03kBV93zH"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"13. Write a Python program to find the sum of all even numbers between 1 and 50.\n",
+        "\"\"\"\n",
+        "\n",
+        "total = 0\n",
+        "for i in range(1, 51):\n",
+        "    if i % 2 == 0:\n",
+        "        total += i\n",
+        "print(\"Sum of even numbers:\", total)"
+      ],
+      "metadata": {
+        "id": "ex145fgZ-PGh"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"14. Write a program to reverse a string using a while loop.\n",
+        "\"\"\"\n",
+        "\n",
+        "\n",
+        "string = input(\"Enter a string: \")\n",
+        "reversed_string = \"\"\n",
+        "i = len(string) - 1\n",
+        "\n",
+        "while i >= 0:\n",
+        "    reversed_string += string[i]\n",
+        "    i -= 1\n",
+        "\n",
+        "print(\"Reversed String:\", reversed_string)"
+      ],
+      "metadata": {
+        "id": "lrIBK9UW-bZ4"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\"\"\"15. Write a Python program to calculate the factorial of a number provided by the user using a while loop.\n",
+        "\"\"\"\n",
+        "\n",
+        "\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "factorial = 1\n",
+        "i = 1\n",
+        "\n",
+        "while i <= num:\n",
+        "    factorial *= i\n",
+        "    i += 1\n",
+        "\n",
+        "print(f\"Factorial of {num} is {factorial}\")"
+      ],
+      "metadata": {
+        "id": "GBGuQz7o-kHg"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
